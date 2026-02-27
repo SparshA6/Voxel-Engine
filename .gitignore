@@ -1,0 +1,29 @@
+
+# Object files
+*.o
+*.obj
+*.dll
+*.so
+*.a
+*.lib
+
+# Build directories
+build/
+bin/
+out/
+
+# CMake (if you add later)
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# VS Code
+.vscode/
+
+# Debug symbols
+*.pdb
+
+# OS files
+.DS_Store
+Thumbs.db
